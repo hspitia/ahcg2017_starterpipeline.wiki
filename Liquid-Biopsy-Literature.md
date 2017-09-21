@@ -12,15 +12,18 @@
 
 5. Heitzer, E., Ulz, P., & Geigl, J. B. (2015). Circulating Tumor DNA as a Liquid Biopsy for Cancer. Clinical Chemistry, 61(1), 112–123. http://doi.org/10.1373/clinchem.2014.222679
 
-6. Pantel, K., & Alix-Panabières, C. (2017). Liquid biopsy in 2016: Circulating tumour cells and cell-free DNA in gastrointestinal cancer. Nature Reviews Gastroenterology & Hepatology, 14(2), 73–74. http://doi.org/10.1038/nrgastro.2016.198
+6. Cai, X., Janku, F., Zhan, Q., & Fan, J. B. (2015). Accessing Genetic Information with Liquid Biopsies. Trends in Genetics, 31(10), 564–575. http://doi.org/10.1016/j.tig.2015.06.001
 
-7. Bardelli, A., & Pantel, K. (2017). Liquid Biopsies, What We Do Not Know (Yet). Cancer Cell, 31(2), 172–179. http://doi.org/10.1016/j.ccell.2017.01.002
+7. Pantel, K., & Alix-Panabières, C. (2017). Liquid biopsy in 2016: Circulating tumour cells and cell-free DNA in gastrointestinal cancer. Nature Reviews Gastroenterology & Hepatology, 14(2), 73–74. http://doi.org/10.1038/nrgastro.2016.198
 
-8. Butler, T. M., Spellman, P. T., & Gray, J. (2017). Circulating-tumor DNA as an early detection and diagnostic tool. Current Opinion in Genetics and Development, 42, 14–21. http://doi.org/10.1016/j.gde.2016.12.003
+8. Bardelli, A., & Pantel, K. (2017). Liquid Biopsies, What We Do Not Know (Yet). Cancer Cell, 31(2), 172–179. http://doi.org/10.1016/j.ccell.2017.01.002
 
-9. Calapre, L., Warburton, L., Millward, M., Ziman, M., & Gray, E. S. (2017). Circulating tumour DNA (ctDNA) as a liquid biopsy for melanoma. Cancer Letters, 404, 62–69. http://doi.org/10.1016/j.canlet.2017.06.030
+9. Butler, T. M., Spellman, P. T., & Gray, J. (2017). Circulating-tumor DNA as an early detection and diagnostic tool. Current Opinion in Genetics and Development, 42, 14–21. http://doi.org/10.1016/j.gde.2016.12.003
 
-10. Cai, X., Janku, F., Zhan, Q., & Fan, J. B. (2015). Accessing Genetic Information with Liquid Biopsies. Trends in Genetics, 31(10), 564–575. http://doi.org/10.1016/j.tig.2015.06.001
+10. Calapre, L., Warburton, L., Millward, M., Ziman, M., & Gray, E. S. (2017). Circulating tumour DNA (ctDNA) as a liquid biopsy for melanoma. Cancer Letters, 404, 62–69. http://doi.org/10.1016/j.canlet.2017.06.030
+
+
+11. Wan, J. C. M., Massie, C., Garcia-Corbacho, J., Mouliere, F., Brenton, J. D., Caldas, C., … Rosenfeld, N. (2017). Liquid biopsies come of age: towards implementation of circulating tumour DNA. Nature Reviews Cancer, 17(4), 223–238. http://doi.org/10.1038/nrc.2017.7
 
 ## New Methods
 
