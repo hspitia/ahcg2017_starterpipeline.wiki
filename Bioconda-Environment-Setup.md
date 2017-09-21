@@ -23,13 +23,13 @@ conda config --add channels conda-forge
 conda config --add channels bioconda
 ```
 
-### Installing required packages
+## Installing required packages
 
 ```{sh}
 conda install samtools trimmomatic bowtie2 picard openjdk r-gplots r-ggplot2 r-gsalib r-reshape
 ```
 
-#### Installing GATK
+### Installing GATK
 
 ```{sh}
 # Get GATK latest version package
