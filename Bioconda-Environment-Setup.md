@@ -1,4 +1,4 @@
-# Bioconda Environment Setup
+## Introduction
 
 The simplest way to deploy an environment with all of the requirements to execute the pipeline as a user with no root privileges is through bioconda. Here you will be guided to a bioconda environment installation and configuration with the bioinformatic required tools for the pipeline.
 
