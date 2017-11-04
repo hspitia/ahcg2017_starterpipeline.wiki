@@ -10,7 +10,7 @@ The simplest way to deploy an environment with all of the requirements to execut
 # Go to home directory
 cd ~
 # Get the Anaconda Python distribution installer
-wget https://repo.continuum.io/archive/Anaconda3-4.4.0-Linux-x86_64.sh
+wget https://repo.continuum.io/archive/Anaconda3-5.0.1-Linux-x86_64.sh
 # Execute the installer and follow the instructions
 bash Anaconda3-4.4.0-Linux-x86_64.sh
 ```
