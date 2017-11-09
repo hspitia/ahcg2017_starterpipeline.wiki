@@ -41,4 +41,4 @@
 
 7. Cohen, J. D., Javed, A. A., Thoburn, C., Wong, F., Tie, J., Gibbs, P., … Lennon, A. M. (2017). Combined circulating tumor DNA and protein biomarker-based liquid biopsy for the earlier detection of pancreatic cancers. Proceedings of the National Academy of Sciences of the United States of America, 114(38), 10202–10207. http://doi.org/10.1073/pnas.1704961114
 
-8. Alcaide, M., Yu, S., Davidson, J., Albuquerque, M., Bushell, K., Fornika, D., … Morin, R. D. (2017). Targeted error-suppressed quantification of circulating tumor DNA using semi-degenerate barcoded adapters and biotinylated baits. Scientific Reports, (August), 1–19. http://doi.org/10.1038/s41598-017-10269-2
+8. Alcaide, M., Yu, S., Davidson, J., Albuquerque, M., Bushell, K., Fornika, D., … Morin, R. D. (2017). Targeted error-suppressed quantification of circulating tumor DNA using semi-degenerate barcoded adapters and biotinylated baits. Scientific Reports, (August), 1–19. http://doi.org/10.1038/s41598-017-10269-2|
